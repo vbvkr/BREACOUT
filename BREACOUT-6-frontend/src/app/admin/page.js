@@ -34,7 +34,7 @@ const LoginForm = () => {
     <div className="flex items-center justify-center w-screen h-screen bg-[#624E88] p-5">
       <form
         onSubmit={handleSubmit}
-        className="flex flex-col justify-center max-w-md w-full mx-auto p-10 bg-[url('/image.png')] bg-cover rounded-lg shadow-lg items-center"
+        className="flex flex-col justify-center max-w-md w-full mx-auto p-10 bg-[url('../../public/image.png')] bg-cover rounded-lg shadow-lg items-center"
       >
         <h2 className="text-3xl font-bold text-center mb-6 text-black ">
           🎀 Login 🎀

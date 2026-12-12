@@ -1,5 +1,5 @@
 const BASE_URL =
-  process.env.NEXT_PUBLIC_API_URL || "https://breacout-6-1.onrender.com";
+  process.env.NEXT_PUBLIC_API_URL || "https://breacout-backend-ten.vercel.app";
 
 function buildUrl(endpoint) {
   const cleanEndpoint = endpoint.replace(/^\/+/, "");

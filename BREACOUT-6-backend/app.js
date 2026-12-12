@@ -10,7 +10,7 @@ import admin from "./modules/admin.js";
 configDotenv();
 const app = express();
 app.use(cors({
-  origin: '*'
+  origin: ['https://vbvkr.github.io', 'http://localhost:3000']
 }));
 
 app.use(express.json());
